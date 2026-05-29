@@ -1,0 +1,5 @@
+.. requests.get('http://localhost:3001/api/notes/3')
+
+.. Content-Type: application/json
+
+requests.post('http://localhost:3001/api/notes', json={ "content": "Requester package on Sublime Text", "important": True })
